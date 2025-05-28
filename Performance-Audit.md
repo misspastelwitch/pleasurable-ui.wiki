@@ -1,0 +1,1 @@
+Op de pagina die we hebben gemaakt gaan we als laatste een performance audit uitvoeren dit om een goede performance te garanderen op de website. Dit gaan we verdelen onder drie onderdelen namelijk (Lighthouse performancetest, PageSpeed Insights en WebPageTest. De resultaten worden aangepast en dit wordt ook verwerkt in de ReadMe van de repositry.
