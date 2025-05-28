@@ -1,0 +1,1 @@
+Hier ga ik testen hoe snel de data word ingeladen met de PageSpeed Insights. Dit ga ik doen met Desktop en Mobile. Het lukt helaas niet om dit uit te voeren omdat PageSpeed Insights zegt dat er geen data is.
